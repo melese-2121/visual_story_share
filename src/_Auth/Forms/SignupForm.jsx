@@ -149,7 +149,7 @@ const SignupForm = () => {
               type="button"
               onClick={() => setShowPassword((s) => !s)}
               aria-label={showPassword ? "Hide password" : "Show password"}
-              className="absolute right-3 top-1/2 -translate-y-1/2 text-sky-400"
+              className="absolute right-3 top-1/2 -translate-y-1/2 text-primary-500"
             >
               {showPassword ? <LiaEyeSlashSolid className="text-[22px]" /> : <LiaEyeSolid className="text-[22px]" />}
             </button>
@@ -171,20 +171,20 @@ const SignupForm = () => {
             onMouseLeave={() => setIsSignupHovered(false)}
             variant="seconday"
             disabled={!isChecked || isCreatingUser}
-            className={`flex mx-auto w-full font-bold rounded-full hover:bg-green-400 border-stone-200 hover:text-white`}
+            className={`flex mx-auto w-full font-bold rounded-full bg-primary-500 hover:bg-primary-600 text-white border-none`}
             type="submit"
           >
             {isCreatingUser ? (
               <Loading text="Creating" isCreatingUser={isCreatingUser} />
             ) : (
               <>
-                <SiGnuprivacyguard className={`text-[18px] ml-3 ${isSignupHovered ? "text-white" : "text-sky-400"} mt-1`} />
+                <SiGnuprivacyguard className={`text-[18px] ml-3 ${isSignupHovered ? "text-white" : "text-primary-500"} mt-1`} />
                 <div className="flex-center flex-1 -ml-6">Sign up</div>
               </>
             )}
           </Button>
 
-          <p className="text-center max-sm:pb-4 pb-1">Have an account? <span><Link className="text-[15px] text-sky-400 hover:text-sky-600 font-bold" to="/sign-in">Sign in</Link></span></p>
+          <p className="text-center max-sm:pb-4 pb-1">Have an account? <span><Link className="text-[15px] text-primary-500 hover:text-primary-600 font-bold" to="/sign-in">Sign in</Link></span></p>
         </Form>
       </div>
 

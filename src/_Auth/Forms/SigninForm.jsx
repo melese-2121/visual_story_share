@@ -105,7 +105,7 @@ const SigninForm = () => {
               type="button"
               onClick={() => setShowPassword((s) => !s)}
               aria-label={showPassword ? "Hide password" : "Show password"}
-              className="absolute right-3 top-1/2 -translate-y-1/2 text-sky-400"
+              className="absolute right-3 top-1/2 -translate-y-1/2 text-primary-500"
             >
               {showPassword ? (
                 <IoEyeOffOutline className="text-[22px]" />
@@ -117,14 +117,14 @@ const SigninForm = () => {
 
           <div className="flex items-center justify-between">
             <div />
-            <Link to="/forgot-password" className="text-sm text-sky-400 hover:text-sky-600">Forgot password?</Link>
+            <Link to="/forgot-password" className="text-sm text-primary-500 hover:text-primary-600">Forgot password?</Link>
           </div>
 
           <Button
             onMouseOver={() => setIsSigninHovered(true)}
             onMouseLeave={() => setIsSigninHovered(false)}
             variant="seconday"
-            className="flex-center mx-auto w-full font-bold rounded-full hover:bg-green-400 border-stone-300 hover:text-white"
+            className="flex-center mx-auto w-full font-bold rounded-full bg-primary-500 hover:bg-primary-600 text-white border-none"
             type="submit"
             disabled={isSubmitting}
           >
@@ -132,13 +132,13 @@ const SigninForm = () => {
               <Loading text="Signing in" isCreatingUser={true} />
             ) : (
               <>
-                <BiLogInCircle className={`text-[22px] ml-3 ${isSigninHovered ? "text-white" : "text-sky-400"}  mt-1 max-sm:hidden`} />
+                <BiLogInCircle className={`text-[22px] ml-3 ${isSigninHovered ? "text-white" : "text-primary-500"}  mt-1 max-sm:hidden`} />
                 <div className=" text-[16px] font-bold flex-center flex-1 -ml-16 mx-sm:-ml-5 ">Sign in</div>
               </>
             )}
           </Button>
 
-          <p className="text-center max-sm:text-sm">Don't have an account? <span><Link className="text-sky-400 hover:text-sky-600 font-bold" to="/sign-up">Sign up</Link></span></p>
+          <p className="text-center max-sm:text-sm">Don't have an account? <span><Link className="text-primary-500 hover:text-primary-600 font-bold" to="/sign-up">Sign up</Link></span></p>
 
           <div className="relative">
             {showToast && <Toast message="Sign in Failed, Please try again!" />}
