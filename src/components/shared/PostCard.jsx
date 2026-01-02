@@ -31,7 +31,7 @@ const PostCard = ({ post, userId }) => {
 
   useEffect(() => {
     const handleScroll = () => {
-      const threshold = 100; // Set your threshold for when the element should be hidden
+      const threshold = 100;
 
       if (window.scrollY > threshold) {
         setIsVisible(false);
@@ -40,10 +40,8 @@ const PostCard = ({ post, userId }) => {
       }
     };
 
-    // Attach the function to the scroll event
     window.addEventListener("scroll", handleScroll);
 
-    // Cleanup the event listener when the component is unmounted
     return () => {
       window.removeEventListener("scroll", handleScroll);
     };
@@ -185,7 +183,6 @@ const PostCard = ({ post, userId }) => {
             )}
           </div>
         </div>
-        {/* Comment icon and input bar */}
         <div className=" flex justify-center mt-5 items-center text-center border-2 py-1 border-gray-200 focus:border-gray-500 rounded-md  px-2 w-full mt-3 my-2">
           <FontAwesomeIcon icon={faComment} className="text-gray-500 mr-2 " />
           <Form className="w-full">

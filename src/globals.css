@@ -302,7 +302,7 @@
 
   /* Custom Styles */
   .input-style {
-    @apply rounded-md border-stone-300 font-mono;
+    @apply rounded-md border-stone-300 font-mono focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-primary-500;
   }
 
   .create-post-form {
