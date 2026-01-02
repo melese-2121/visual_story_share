@@ -26,7 +26,7 @@ const VoiceToText = () => {
       }
 
       setTranscript(final);
-      console.log(final); // Log the final transcript to the console
+      console.log(final);
     };
 
     recognition.onerror = (event) => {

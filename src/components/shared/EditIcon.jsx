@@ -1,4 +1,3 @@
-// EditIcon.js
 import React from "react";
 import { FaEdit } from "react-icons/fa";
 

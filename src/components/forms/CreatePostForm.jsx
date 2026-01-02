@@ -62,35 +62,28 @@ const CreatePostForm = () => {
   };
 
   const handleCancel = () => {
-    // Redirect to the home page or any other desired page
     navigate("/");
   };
 
   const handleImageSelect = (imageFile) => {
-    // Handle the selected image in the CreatePostForm component
     setSelectedImage(imageFile);
     formik.setFieldValue("file", imageFile);
   };
   const handleEmojiSelect = (emoji) => {
-    // Get the current cursor position
     const cursorPosition = textareaRef.current.selectionStart;
 
-    // Append the selected emoji to the existing text value at the cursor position
     const updatedText =
       formik.values.caption.slice(0, cursorPosition) +
       emoji.native +
       formik.values.caption.slice(cursorPosition);
 
-    // Set the updated text value to the form field
     formik.setFieldValue("caption", updatedText);
 
-    // Move the cursor to the end of the textarea
     textareaRef.current.setSelectionRange(
       cursorPosition + emoji.native.length,
       cursorPosition + emoji.native.length
     );
 
-    // Set focus on the textarea
     textareaRef.current.focus();
   };
   return (
@@ -209,7 +202,6 @@ const CreatePostForm = () => {
         )}
       </div>
       <div className="flex justify-between mb-4">
-        {/* ... (existing buttons) ... */}
 
         <div className="flex ml-auto gap-3">
           <button

@@ -1,16 +1,13 @@
 import React, { useState, useEffect } from "react";
 
 const Toast = ({ message }) => {
-  // State to manage the visibility of the toast
   const [visible, setVisible] = useState(true);
 
-  // Effect to close the toast after 3000 milliseconds (adjust as needed)
   useEffect(() => {
     const timer = setTimeout(() => {
       setVisible(false);
     }, 10000);
 
-    // Clear the timeout if the component unmounts or if onClose is called
     return () => clearTimeout(timer);
   }, []);
 

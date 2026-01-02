@@ -48,12 +48,10 @@ const AuthProvider = ({ children }) => {
     } catch (error) {
       console.log(error);
     } finally {
-      // Set loading state false
       setIsLoading(false);
     }
   };
   useEffect(() => {
-    // localStorage.getItem("cookieFallback") === null
     if (localStorage.getItem("cookieFallback") === "[]") navigate("/sign-in");
 
     checkAuthenticatedUser();

@@ -36,12 +36,10 @@ const SignupForm = () => {
   const [isSignupHovered, setIsSignupHovered] = useState(false);
   const [error, setError] = useState(false);
 
-  // Handle State of checkbox
   const handleCheckboxChange = (e) => {
     setIsChecked(e.target.checked);
   };
 
-  // Handle The Submit of The Form.
   const onSubmit = async (values, { resetForm }) => {
     const newUser = await createUserAccount(values);
     if (!newUser) {
